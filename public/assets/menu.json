@@ -1,0 +1,94 @@
+{
+  "Appetizer": [
+    "Paneer Tikka",
+    "Almond Shahi Broccoli Kabab",
+    "Broccoli Hot Chilli",
+    "Tandoori Chicken (Half)",
+    "Tandoori Chicken (Full)",
+    "Murgh Cheese Malai Tikka",
+    "Chicken Tikka",
+    "Murrel Fish Tikka"
+  ],
+  "Salads": [
+    "Grilled Pineapple With Trio Pepper Salad",
+    "Fatoush Salad",
+    "Greek Salad",
+    "Exotic Fruit & Nut Salad",
+    "Fig With Kale Salad"
+  ],
+  "Akalyan Empire Signature Dishes": [
+    "Laham Charsi",
+    "Laham Afgani",
+    "Laham Badami",
+    "Laham Roast",
+    "Laham Zafrani",
+    "Laham Namkeen",
+    "Chopes",
+    "Mundi (Goat Head)",
+    "Namkeen Mundi (Goat Head)",
+    "Peshawari Namkeen Nalli",
+    "Roasted Nalli",
+    "Tala-Hua Nalli"
+  ],
+  "Signature Dishes": [
+    "Laham Charsi",
+    "Laham Afgani",
+    "Laham Badami",
+    "Laham Roast",
+    "Laham Zafrani",
+    "Laham Namkeen",
+    "Mundi (Goat Head)",
+    "Peshawari Namkeen Nalli (Half)",
+    "Peshawari Namkeen Nalli (Full)",
+    "Roasted Nalli (Half)",
+    "Roasted Nalli (Full)",
+    "Shahi Warqi Kebab Namkeen",
+    "Zafrani Shahi Warqi Kebab",
+    "Masala Shahi Warqi Kebab",
+    "Tala-Hua Gosht (Half)",
+    "Tala-Hua Gosht (Full)",
+    "Haneed (Shoulder)",
+    "Raan (Shoulder)"
+  ],
+  "Signature Mutton Biryani": [
+    "Mutton Biryani"
+  ],
+  "Desserts": [
+    "Apricot Truffle"
+  ],
+  "Refreshment Drinks": [
+    "Pink Lady Mocktail",
+    "Green Kiwi Cooler",
+    "Strawberry Mint Cooler",
+    "Mango Tango",
+    "Dragon Fruit Lemonade",
+    "Coke Tin",
+    "Thums Up Tin",
+    "Sprite Tin",
+    "Diet Coke",
+    "Campa Cola",
+    "Coke (Glass Bottle)",
+    "Sprite (Glass Bottle)",
+    "Thums Up (Glass Bottle)",
+    "Water Bottle (1ltr)",
+    "Water Bottle (500ml)"
+  ],
+  "Biryani Bazar": [
+    "Empire Signature Mutton Biryani",
+    "Chicken Biryani"
+  ],
+  "Others": [
+    "Shahi Warqi Kebab Namkeen",
+    "Zafrani Shahi Warqi Kebab",
+    "Masala Shahi Warqi Kebab",
+    "Haneed (Shoulder)",
+    "Raan Shoulder",
+    "Tala-Hua Gosht",
+    "Tandoori Chicken",
+    "Malai Kulfi",
+    "Kangdi Kebab",
+    "Chicken 65",
+    "Chilli Garlic Prawns",
+    "Tandoori Grilled Pomfret"
+  ]
+}
